@@ -22,6 +22,12 @@ import Link from '@cloudscape-design/components/link';
 // Dashboard and application definitions with category information
 const dashboards = [
   {
+    route: '/seller-dashboard',
+    title: 'Amazon Seller Dashboard',
+    description: 'Comprehensive business performance dashboard for Amazon sellers with sales analytics, order management, and advertising metrics.',
+    category: 'Dashboards',
+  },
+  {
     route: '/cards',
     title: 'Card View',
     description: 'Comprehensive card-based data visualization and management.',
