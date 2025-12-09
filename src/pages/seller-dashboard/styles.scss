@@ -1,0 +1,201 @@
+// Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved.
+// SPDX-License-Identifier: MIT-0
+
+.seller-dashboard {
+  min-height: 100vh;
+  background: #f8f8f8;
+
+  .workspace-tabs {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #d1d5db;
+    padding: 12px 12px 0 12px;
+    position: relative;
+
+    .scroll-button {
+      width: 32px;
+      height: 32px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: transparent;
+      border: none;
+      cursor: pointer;
+      flex-shrink: 0;
+      padding: 0;
+      color: #9ba7b6;
+
+      &:hover {
+        color: #0972d3;
+      }
+
+      &.scroll-right {
+        color: #0972d3;
+      }
+    }
+
+    .tabs-container {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex: 1;
+      overflow-x: auto;
+      scroll-behavior: smooth;
+      scrollbar-width: none;
+
+      &::-webkit-scrollbar {
+        display: none;
+      }
+    }
+
+    .workspace-tab {
+      display: flex;
+      flex-direction: column;
+      min-width: 250px;
+      padding: 12px 16px;
+      border-radius: 8px 8px 0 0;
+      border: none;
+      border-top: 1px solid #e9ebed;
+      background: #e9ebed;
+      cursor: pointer;
+      text-align: left;
+      transition: all 0.2s;
+
+      &.active {
+        background: #f8f8f8;
+        border-top: 5px solid #1e63ee;
+      }
+
+      &:hover:not(.active) {
+        background: #f0f0f0;
+      }
+
+      .tab-title {
+        color: rgba(0, 7, 22, 1);
+        font-family: 'Amazon Ember', -apple-system, Roboto, Helvetica, sans-serif;
+        font-size: 16px;
+        font-weight: 800;
+        line-height: 24px;
+        letter-spacing: -0.2px;
+        margin-bottom: 4px;
+      }
+
+      .tab-kpi {
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+
+        .kpi-label {
+          color: rgba(0, 7, 22, 1);
+          font-family: 'Amazon Ember', -apple-system, Roboto, Helvetica, sans-serif;
+          font-size: 12px;
+          font-weight: 400;
+          line-height: 16px;
+        }
+
+        .kpi-value {
+          display: flex;
+          align-items: center;
+          gap: 10px;
+
+          .primary-value {
+            color: rgba(0, 7, 22, 1);
+            font-family: 'Open Sans', -apple-system, Roboto, Helvetica, sans-serif;
+            font-size: 20px;
+            font-weight: 400;
+            line-height: 24px;
+            letter-spacing: -0.2px;
+          }
+
+          .sub-value {
+            color: #5f6b7a;
+            font-family: 'Open Sans', -apple-system, Roboto, Helvetica, sans-serif;
+            font-size: 20px;
+            font-weight: 400;
+            line-height: 24px;
+          }
+
+          .indicator {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+
+            .indicator-text {
+              color: #d91515;
+              font-family: 'SF Pro Display', -apple-system, Roboto, Helvetica, sans-serif;
+              font-size: 14px;
+              font-weight: 400;
+              line-height: 24px;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .main-content {
+    background: #f8f8f8;
+    padding: 16px;
+
+    @media (max-width: 768px) {
+      padding: 12px;
+    }
+  }
+
+  .action-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 16px;
+
+    @media (max-width: 768px) {
+      flex-direction: column;
+      align-items: stretch;
+
+      .primary-actions,
+      .secondary-actions {
+        width: 100%;
+
+        > div {
+          width: 100%;
+          flex-wrap: wrap;
+        }
+      }
+    }
+  }
+
+  .sales-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+
+    @media (max-width: 768px) {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  }
+
+  .chart-container {
+    margin-top: 12px;
+  }
+
+  .news-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 0;
+
+    a {
+      flex: 1;
+    }
+
+    @media (max-width: 768px) {
+      flex-wrap: wrap;
+    }
+  }
+}
