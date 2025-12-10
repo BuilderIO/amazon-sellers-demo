@@ -229,150 +229,188 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    background-color: #ffffff;
-    border-bottom: 1px solid #eaeded;
-    padding: 0 16px;
-    height: 50px;
+    background-color: #0f1b2a;
+    padding: 11px 20px 11px 20px;
+    height: 56px;
     width: 100%;
-    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.1);
     position: sticky;
     top: 0;
     z-index: 1000;
+    gap: 16px;
 
-    .navbar-left {
+    .navbar-service {
       display: flex;
       align-items: center;
-      gap: 16px;
+      gap: 12px;
 
-      .logo-container {
+      .amazon-logo {
         display: flex;
-        align-items: center;
-
-        .navbar-logo {
-          height: 30px;
-          width: auto;
-        }
+        width: 54px;
+        height: 18px;
       }
 
-      .marketplace-selector {
+      .store-name {
+        color: #d1d5db;
+        text-align: center;
+        font-family: 'Open Sans', -apple-system, Roboto, Helvetica, sans-serif;
+        font-size: 14px;
+        font-weight: 800;
+        line-height: 18px;
+      }
+
+      .divider {
+        width: 1px;
+        height: 34px;
+        background: #414d5c;
+      }
+
+      .market-selector {
         display: flex;
         align-items: center;
         gap: 4px;
-        padding: 4px 8px;
-        border: 1px solid #d5dbdb;
-        border-radius: 4px;
         cursor: pointer;
-        font-size: 13px;
-        color: #0f1111;
-        background: #f0f2f2;
 
-        &:hover {
-          background: #e3e6e6;
+        .market-text {
+          color: #d1d5db;
+          font-family: 'Open Sans', -apple-system, Roboto, Helvetica, sans-serif;
+          font-size: 14px;
+          font-weight: 800;
+          line-height: 18px;
         }
+      }
 
-        .marketplace-flag {
-          font-size: 16px;
-        }
+      .account-health {
+        display: flex;
+        align-items: center;
+        gap: 5px;
 
-        .marketplace-name {
+        .health-label {
+          color: #d1d5db;
+          font-family: 'Amazon Ember', -apple-system, Roboto, Helvetica, sans-serif;
+          font-size: 14px;
           font-weight: 700;
+          line-height: 20px;
+        }
+
+        .health-badge {
+          display: flex;
+          height: 25px;
+          padding: 4px 20px;
+          justify-content: center;
+          align-items: center;
+          border-radius: 20px;
+          background: #27a847;
+          color: #ffffff;
+          font-family: 'Amazon Ember', -apple-system, Roboto, Helvetica, sans-serif;
+          font-size: 14px;
+          font-weight: 700;
+          line-height: 20px;
         }
       }
     }
 
-    .navbar-center {
+    .navbar-search {
       flex: 1;
       display: flex;
       justify-content: center;
-      padding: 0 20px;
-      overflow: hidden;
+      max-width: 301px;
 
-      .nav-links {
-        display: flex;
-        align-items: center;
-        gap: 20px;
-        overflow-x: auto;
-        scrollbar-width: none;
-
-        &::-webkit-scrollbar {
-          display: none;
-        }
-
-        .nav-link {
-          color: #0f1111;
-          text-decoration: none;
-          font-size: 14px;
-          font-weight: 500;
-          white-space: nowrap;
-          padding: 4px 0;
-          border-bottom: 2px solid transparent;
-
-          &:hover {
-            color: #007185;
-            border-bottom-color: #007185;
-          }
-        }
-      }
-    }
-
-    .navbar-right {
-      display: flex;
-      align-items: center;
-      gap: 16px;
-
-      .search-container {
+      .search-input-wrapper {
         position: relative;
+        width: 100%;
         display: flex;
         align-items: center;
+        min-height: 32px;
+        padding: 4px 12px 4px 10px;
+        border-radius: 8px;
+        border: 1px solid #656871;
+        background: #161d26;
 
         .search-icon {
-          position: absolute;
-          left: 8px;
-          color: #565959;
-          pointer-events: none;
+          width: 16px;
+          height: 16px;
+          margin-right: 8px;
+          flex-shrink: 0;
         }
 
-        .navbar-search {
-          padding: 6px 8px 6px 30px;
-          border: 1px solid #888c8c;
-          border-radius: 4px;
-          font-size: 14px;
-          width: 200px;
-          outline: none;
-
-          &:focus {
-            border-color: #007185;
-            box-shadow: 0 0 0 3px rgba(0, 113, 133, 0.2);
-          }
-        }
-      }
-
-      .navbar-actions {
-        display: flex;
-        align-items: center;
-        gap: 8px;
-
-        .icon-button {
-          background: none;
+        .search-input {
+          flex: 1;
           border: none;
-          cursor: pointer;
-          padding: 8px;
-          border-radius: 4px;
-          color: #565959;
-          display: flex;
-          align-items: center;
-          justify-content: center;
+          outline: none;
+          background: transparent;
+          color: #dedee3;
+          font-family: 'Amazon Ember', -apple-system, Roboto, Helvetica, sans-serif;
+          font-size: 14px;
+          font-style: italic;
+          font-weight: 400;
+          line-height: 20px;
 
-          &:hover {
-            background-color: #f2f4f8;
-            color: #0f1111;
+          &::placeholder {
+            color: #a4a4ad;
           }
         }
       }
     }
 
-    @media (max-width: 1200px) {
-      .navbar-center {
+    .navbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+
+      .divider {
+        width: 1px;
+        height: 34px;
+        background: #414d5c;
+      }
+
+      .action-group {
+        display: flex;
+        align-items: center;
+        gap: 4px;
+        cursor: pointer;
+
+        .action-text {
+          color: #d1d5db;
+          font-family: 'Amazon Ember', -apple-system, Roboto, Helvetica, sans-serif;
+          font-size: 14px;
+          font-weight: 700;
+          line-height: 20px;
+        }
+      }
+
+      .envelope-icon,
+      .settings-icon {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+      }
+    }
+
+    @media (max-width: 1024px) {
+      .navbar-search {
+        max-width: 200px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      gap: 8px;
+      padding: 11px 12px;
+
+      .navbar-service {
+        gap: 8px;
+
+        .store-name,
+        .account-health {
+          display: none;
+        }
+      }
+
+      .navbar-search {
+        max-width: 150px;
+      }
+
+      .action-group .action-text {
         display: none;
       }
     }
