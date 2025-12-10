@@ -2,18 +2,22 @@
 // SPDX-License-Identifier: MIT-0
 
 .seller-dashboard {
-  // Nike-inspired color palette - bold, minimal, high contrast
-  --nike-black: #111111;
-  --nike-white: #ffffff;
-  --nike-gray: #e5e5e5;
-  --nike-gray-medium: #757575;
-  --nike-gray-dark: #333333;
-  --nike-orange: #ff5a00;
-  --nike-orange-hover: #e54f00;
+  // Amazon.com color palette
+  --amazon-orange: #ff9900;
+  --amazon-orange-dark: #e88b00;
+  --amazon-navy: #232f3e;
+  --amazon-navy-light: #37475a;
+  --amazon-black: #131a22;
+  --amazon-blue: #146eb4;
+  --amazon-blue-hover: #0f5a8f;
+  --amazon-gray-light: #f3f3f3;
+  --amazon-gray: #eaeded;
+  --amazon-gray-medium: #888888;
+  --amazon-white: #ffffff;
 
   min-height: 100vh;
-  background: var(--nike-white);
-  font-family: 'Helvetica Neue', 'Futura', -apple-system, Roboto, Helvetica, sans-serif;
+  background: var(--amazon-gray-light);
+  font-family: 'Amazon Ember', Arial, sans-serif;
 
   .workspace-tabs {
     display: flex;
