@@ -264,15 +264,15 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    background: linear-gradient(135deg, #0a5f8a 0%, #1a7ba8 50%, #2891c4 100%);
-    padding: 11px 20px;
-    height: 56px;
+    background: var(--nike-black);
+    padding: 0 24px;
+    height: 60px;
     width: 100%;
     position: sticky;
     top: 0;
     z-index: 1000;
-    gap: 16px;
-    box-shadow: 0 4px 16px rgba(26, 123, 168, 0.25);
+    gap: 20px;
+    border-bottom: 1px solid var(--nike-gray-dark);
 
     .navbar-service {
       display: flex;
