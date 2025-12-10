@@ -77,8 +77,20 @@
       transition: all 0.2s ease;
 
       &.active {
-        background: var(--amazon-gray-light);
+        background: var(--amazon-white);
         border-top-color: var(--amazon-orange);
+
+        .tab-title {
+          color: #0f1111;
+        }
+
+        .kpi-label {
+          color: #565959;
+        }
+
+        .primary-value {
+          color: #0f1111;
+        }
       }
 
       &:hover:not(.active) {
