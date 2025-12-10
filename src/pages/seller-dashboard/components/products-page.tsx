@@ -159,20 +159,19 @@ export function ProductsPage() {
             }
           >
             <BarChart
-              series={[
-                {
-                  title: 'Products',
-                  type: 'bar',
-                  data: listingsStatusData,
-                },
-              ]}
+              series={listingsStatusData.map(item => ({
+                title: item.x,
+                type: 'bar',
+                data: [{ x: item.x, y: item.y }],
+                color: item.color,
+              }))}
               xScaleType="categorical"
               yTitle="Count"
-              height={300}
+              height={500}
               hideFilter
               hideLegend
               horizontalBars
-              stackedBars={false}
+              stackedBars
               xDomain={listingsStatusData.map(d => d.x)}
               empty={
                 <Box textAlign="center" color="inherit">
