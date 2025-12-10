@@ -147,46 +147,45 @@
   }
 
   .main-content {
-    background: var(--nike-white);
-    padding: 48px 24px;
-    max-width: 1440px;
+    background: var(--amazon-gray-light);
+    padding: 20px;
+    max-width: 1500px;
     margin: 0 auto;
 
     @media (max-width: 768px) {
-      padding: 24px 16px;
+      padding: 14px;
     }
 
-    // Nike-inspired typography
+    // Amazon typography
     h1, h2, h3 {
-      font-family: 'Helvetica Neue', 'Futura', -apple-system, Roboto, sans-serif;
+      font-family: 'Amazon Ember', Arial, sans-serif;
       font-weight: 700;
-      color: var(--nike-black);
-      letter-spacing: -0.5px;
+      color: var(--amazon-black);
     }
 
     h1 {
-      font-size: 48px;
-      line-height: 52px;
-      margin-bottom: 32px;
+      font-size: 28px;
+      line-height: 36px;
+      margin-bottom: 14px;
     }
 
     h2 {
-      font-size: 32px;
-      line-height: 36px;
-      margin-bottom: 24px;
+      font-size: 21px;
+      line-height: 28px;
+      margin-bottom: 10px;
     }
 
     h3 {
-      font-size: 24px;
-      line-height: 28px;
-      margin-bottom: 16px;
+      font-size: 18px;
+      line-height: 24px;
+      margin-bottom: 8px;
     }
 
     p {
-      font-family: 'Helvetica Neue', -apple-system, Roboto, sans-serif;
-      font-size: 16px;
-      line-height: 24px;
-      color: var(--nike-gray-dark);
+      font-family: 'Amazon Ember', Arial, sans-serif;
+      font-size: 14px;
+      line-height: 20px;
+      color: #0f1111;
     }
   }
 
