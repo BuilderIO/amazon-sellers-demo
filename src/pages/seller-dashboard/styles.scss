@@ -22,15 +22,15 @@
   .workspace-tabs {
     display: flex;
     align-items: center;
-    gap: 16px;
-    background: var(--nike-black);
-    padding: 0 24px;
+    gap: 12px;
+    background: var(--amazon-navy);
+    padding: 0 20px;
     position: relative;
-    border-bottom: 1px solid var(--nike-gray-dark);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
 
     .scroll-button {
-      width: 40px;
-      height: 60px;
+      width: 32px;
+      height: 48px;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -39,14 +39,14 @@
       cursor: pointer;
       flex-shrink: 0;
       padding: 0;
-      color: var(--nike-gray-medium);
+      color: var(--amazon-gray-medium);
 
       &:hover {
-        color: var(--nike-white);
+        color: var(--amazon-orange);
       }
 
       &.scroll-right {
-        color: var(--nike-white);
+        color: var(--amazon-orange);
       }
     }
 
@@ -67,33 +67,30 @@
     .workspace-tab {
       display: flex;
       flex-direction: column;
-      min-width: 200px;
-      padding: 20px 8px 16px;
+      min-width: 220px;
+      padding: 12px 14px;
       border: none;
-      border-bottom: 3px solid transparent;
+      border-top: 3px solid transparent;
       background: transparent;
       cursor: pointer;
       text-align: left;
-      transition: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+      transition: all 0.2s ease;
 
       &.active {
-        background: transparent;
-        border-bottom-color: var(--nike-white);
+        background: var(--amazon-gray-light);
+        border-top-color: var(--amazon-orange);
       }
 
       &:hover:not(.active) {
-        background: rgba(255, 255, 255, 0.05);
-        border-bottom-color: var(--nike-gray-medium);
+        background: rgba(255, 255, 255, 0.1);
       }
 
       .tab-title {
-        color: var(--nike-white);
-        font-family: 'Helvetica Neue', 'Futura', -apple-system, Roboto, sans-serif;
-        font-size: 11px;
+        color: var(--amazon-white);
+        font-family: 'Amazon Ember', Arial, sans-serif;
+        font-size: 14px;
         font-weight: 700;
-        line-height: 16px;
-        letter-spacing: 0.5px;
-        text-transform: uppercase;
+        line-height: 20px;
         margin-bottom: 6px;
       }
 
@@ -103,13 +100,11 @@
         gap: 2px;
 
         .kpi-label {
-          color: var(--nike-gray-medium);
-          font-family: 'Helvetica Neue', -apple-system, Roboto, sans-serif;
-          font-size: 10px;
-          font-weight: 500;
-          line-height: 14px;
-          letter-spacing: 0.5px;
-          text-transform: uppercase;
+          color: var(--amazon-gray-medium);
+          font-family: 'Amazon Ember', Arial, sans-serif;
+          font-size: 12px;
+          font-weight: 400;
+          line-height: 16px;
         }
 
         .kpi-value {
@@ -118,20 +113,19 @@
           gap: 10px;
 
           .primary-value {
-            color: var(--nike-white);
-            font-family: 'Helvetica Neue', -apple-system, Roboto, sans-serif;
-            font-size: 22px;
+            color: var(--amazon-white);
+            font-family: 'Amazon Ember', Arial, sans-serif;
+            font-size: 20px;
             font-weight: 700;
-            line-height: 28px;
-            letter-spacing: -0.5px;
+            line-height: 24px;
           }
 
           .sub-value {
-            color: var(--nike-gray-medium);
-            font-family: 'Helvetica Neue', -apple-system, Roboto, sans-serif;
-            font-size: 18px;
-            font-weight: 500;
-            line-height: 24px;
+            color: var(--amazon-gray);
+            font-family: 'Amazon Ember', Arial, sans-serif;
+            font-size: 16px;
+            font-weight: 400;
+            line-height: 20px;
           }
 
           .indicator {
@@ -140,10 +134,10 @@
             gap: 5px;
 
             .indicator-text {
-              color: var(--nike-orange);
-              font-family: 'Helvetica Neue', -apple-system, Roboto, sans-serif;
+              color: #d13212;
+              font-family: 'Amazon Ember', Arial, sans-serif;
               font-size: 13px;
-              font-weight: 600;
+              font-weight: 400;
               line-height: 24px;
             }
           }
