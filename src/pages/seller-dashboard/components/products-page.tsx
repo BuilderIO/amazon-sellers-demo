@@ -13,10 +13,7 @@ import ColumnLayout from '@cloudscape-design/components/column-layout';
 import Cards from '@cloudscape-design/components/cards';
 import Button from '@cloudscape-design/components/button';
 import ButtonDropdown from '@cloudscape-design/components/button-dropdown';
-import Table from '@cloudscape-design/components/table';
-import TextFilter from '@cloudscape-design/components/text-filter';
-import Pagination from '@cloudscape-design/components/pagination';
-import PropertyFilter from '@cloudscape-design/components/property-filter';
+
 
 const listingsStatusData = [
   { x: 'Active', y: 544, color: '#688ae8' },
