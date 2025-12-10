@@ -318,15 +318,14 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    background: var(--nike-black);
-    padding: 0 24px;
+    background: var(--amazon-black);
+    padding: 0 20px;
     height: 60px;
     width: 100%;
     position: sticky;
     top: 0;
     z-index: 1000;
-    gap: 20px;
-    border-bottom: 1px solid var(--nike-gray-dark);
+    gap: 16px;
 
     .navbar-service {
       display: flex;
@@ -335,20 +334,17 @@
 
       .amazon-logo {
         display: flex;
-        width: 54px;
-        height: 18px;
-        filter: brightness(0) invert(1);
+        width: 76px;
+        height: 24px;
       }
 
       .store-name {
-        color: var(--nike-white);
+        color: var(--amazon-white);
         text-align: center;
-        font-family: 'Helvetica Neue', 'Futura', -apple-system, Roboto, sans-serif;
-        font-size: 13px;
+        font-family: 'Amazon Ember', Arial, sans-serif;
+        font-size: 14px;
         font-weight: 700;
-        line-height: 18px;
-        letter-spacing: 0.5px;
-        text-transform: uppercase;
+        line-height: 20px;
       }
 
       .divider {
@@ -369,12 +365,11 @@
         }
 
         .market-text {
-          color: var(--nike-white);
-          font-family: 'Helvetica Neue', -apple-system, Roboto, sans-serif;
-          font-size: 12px;
-          font-weight: 600;
-          line-height: 18px;
-          letter-spacing: 0.3px;
+          color: var(--amazon-white);
+          font-family: 'Amazon Ember', Arial, sans-serif;
+          font-size: 14px;
+          font-weight: 400;
+          line-height: 20px;
         }
       }
 
@@ -384,30 +379,26 @@
         gap: 8px;
 
         .health-label {
-          color: var(--nike-gray-medium);
-          font-family: 'Helvetica Neue', -apple-system, Roboto, sans-serif;
-          font-size: 11px;
-          font-weight: 600;
+          color: var(--amazon-gray);
+          font-family: 'Amazon Ember', Arial, sans-serif;
+          font-size: 12px;
+          font-weight: 400;
           line-height: 20px;
-          letter-spacing: 0.5px;
-          text-transform: uppercase;
         }
 
         .health-badge {
           display: flex;
-          height: 24px;
-          padding: 0 16px;
+          height: 22px;
+          padding: 0 12px;
           justify-content: center;
           align-items: center;
-          border-radius: 12px;
-          background: var(--nike-white);
-          color: var(--nike-black);
-          font-family: 'Helvetica Neue', -apple-system, Roboto, sans-serif;
-          font-size: 11px;
+          border-radius: 2px;
+          background: #007600;
+          color: var(--amazon-white);
+          font-family: 'Amazon Ember', Arial, sans-serif;
+          font-size: 12px;
           font-weight: 700;
           line-height: 20px;
-          letter-spacing: 0.5px;
-          text-transform: uppercase;
         }
       }
     }
@@ -423,16 +414,17 @@
         width: 100%;
         display: flex;
         align-items: center;
-        min-height: 40px;
-        padding: 0 16px;
-        border-radius: 24px;
+        min-height: 38px;
+        padding: 0 10px;
+        border-radius: 4px;
         border: none;
-        background: var(--nike-gray-dark);
-        transition: all 0.15s ease;
+        background: var(--amazon-white);
+        transition: all 0.2s ease;
 
         &:hover,
         &:focus-within {
-          background: #444444;
+          outline: 3px solid var(--amazon-orange);
+          outline-offset: -3px;
         }
 
         .search-icon {
@@ -447,14 +439,14 @@
           border: none;
           outline: none;
           background: transparent;
-          color: var(--nike-white);
-          font-family: 'Helvetica Neue', -apple-system, Roboto, sans-serif;
+          color: var(--amazon-black);
+          font-family: 'Amazon Ember', Arial, sans-serif;
           font-size: 14px;
-          font-weight: 500;
+          font-weight: 400;
           line-height: 20px;
 
           &::placeholder {
-            color: var(--nike-gray-medium);
+            color: #555555;
           }
         }
       }
@@ -467,8 +459,8 @@
 
       .divider {
         width: 1px;
-        height: 24px;
-        background: var(--nike-gray-dark);
+        height: 30px;
+        background: #3a4553;
       }
 
       .action-group {
@@ -483,12 +475,11 @@
         }
 
         .action-text {
-          color: var(--nike-white);
-          font-family: 'Helvetica Neue', -apple-system, Roboto, sans-serif;
-          font-size: 12px;
-          font-weight: 600;
+          color: var(--amazon-white);
+          font-family: 'Amazon Ember', Arial, sans-serif;
+          font-size: 14px;
+          font-weight: 400;
           line-height: 20px;
-          letter-spacing: 0.3px;
         }
       }
 
