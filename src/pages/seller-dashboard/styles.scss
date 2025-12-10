@@ -199,7 +199,8 @@
     }
   }
 
-  .products-page {
+  .products-page,
+  .inventory-page {
     .action-bar {
       display: flex;
       justify-content: space-between;
@@ -222,6 +223,26 @@
           }
         }
       }
+    }
+  }
+
+  .inventory-page {
+    .factor-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .storage-tabs {
+      display: flex;
+      gap: 12px;
+      border-bottom: 2px solid #eaeded;
+      margin-bottom: 16px;
+    }
+
+    .storage-bar {
+      margin: 12px 0;
     }
   }
 

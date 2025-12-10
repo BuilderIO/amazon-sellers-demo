@@ -10,6 +10,7 @@ import { SalesSection } from './components/sales-section';
 import { OrdersNewsSection } from './components/orders-news-section';
 import { ForumsAdvertisingSection } from './components/forums-advertising-section';
 import { ProductsPage } from './components/products-page';
+import { InventoryPage } from './components/inventory-page';
 import { Navbar } from './components/navbar';
 
 export function App() {
@@ -19,6 +20,8 @@ export function App() {
     switch (activeWorkspace) {
       case 'products':
         return <ProductsPage />;
+      case 'inventory':
+        return <InventoryPage />;
       case 'my-business':
       default:
         return (
