@@ -369,18 +369,16 @@
         width: 100%;
         display: flex;
         align-items: center;
-        min-height: 32px;
-        padding: 4px 12px 4px 10px;
-        border-radius: 20px;
-        border: 1px solid rgba(255, 255, 255, 0.2);
-        background: rgba(255, 255, 255, 0.15);
-        backdrop-filter: blur(10px);
-        transition: all 0.2s ease;
+        min-height: 40px;
+        padding: 0 16px;
+        border-radius: 24px;
+        border: none;
+        background: var(--nike-gray-dark);
+        transition: all 0.15s ease;
 
         &:hover,
         &:focus-within {
-          background: rgba(255, 255, 255, 0.25);
-          border-color: rgba(255, 255, 255, 0.35);
+          background: #444444;
         }
 
         .search-icon {
@@ -395,15 +393,14 @@
           border: none;
           outline: none;
           background: transparent;
-          color: #ffffff;
-          font-family: 'Amazon Ember', -apple-system, Roboto, Helvetica, sans-serif;
+          color: var(--nike-white);
+          font-family: 'Helvetica Neue', -apple-system, Roboto, sans-serif;
           font-size: 14px;
-          font-style: italic;
-          font-weight: 400;
+          font-weight: 500;
           line-height: 20px;
 
           &::placeholder {
-            color: rgba(255, 255, 255, 0.7);
+            color: var(--nike-gray-medium);
           }
         }
       }
