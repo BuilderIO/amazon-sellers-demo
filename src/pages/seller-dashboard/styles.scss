@@ -2,24 +2,18 @@
 // SPDX-License-Identifier: MIT-0
 
 .seller-dashboard {
-  // Beachy color palette
-  --beach-ocean-deep: #0a5f8a;
-  --beach-ocean-mid: #1a7ba8;
-  --beach-ocean-light: #2891c4;
-  --beach-turquoise: #4ecdc4;
-  --beach-turquoise-light: #50e3c2;
-  --beach-coral: #ff9a58;
-  --beach-coral-pink: #ff6b6b;
-  --beach-sand: #f4e8d7;
-  --beach-sand-light: #f9f1e5;
-  --beach-sand-lighter: #fcf6ed;
-  --beach-cream: #fef9f3;
-  --beach-white: #ffffff;
-  --beach-text-dark: #2c3e50;
-  --beach-text-medium: #6b7280;
+  // Nike-inspired color palette - bold, minimal, high contrast
+  --nike-black: #111111;
+  --nike-white: #ffffff;
+  --nike-gray: #e5e5e5;
+  --nike-gray-medium: #757575;
+  --nike-gray-dark: #333333;
+  --nike-orange: #ff5a00;
+  --nike-orange-hover: #e54f00;
 
   min-height: 100vh;
-  background: linear-gradient(135deg, var(--beach-cream) 0%, #fdf5eb 100%);
+  background: var(--nike-white);
+  font-family: 'Helvetica Neue', 'Futura', -apple-system, Roboto, Helvetica, sans-serif;
 
   .workspace-tabs {
     display: flex;
