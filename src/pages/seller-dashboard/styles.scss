@@ -18,15 +18,15 @@
   .workspace-tabs {
     display: flex;
     align-items: center;
-    gap: 10px;
-    background: linear-gradient(180deg, #f4e8d7 0%, #ede0cf 100%);
-    padding: 12px 12px 0 12px;
+    gap: 16px;
+    background: var(--nike-black);
+    padding: 0 24px;
     position: relative;
-    box-shadow: 0 2px 8px rgba(255, 154, 88, 0.08);
+    border-bottom: 1px solid var(--nike-gray-dark);
 
     .scroll-button {
-      width: 32px;
-      height: 32px;
+      width: 40px;
+      height: 60px;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -35,14 +35,14 @@
       cursor: pointer;
       flex-shrink: 0;
       padding: 0;
-      color: #a89478;
+      color: var(--nike-gray-medium);
 
       &:hover {
-        color: #4ecdc4;
+        color: var(--nike-white);
       }
 
       &.scroll-right {
-        color: #4ecdc4;
+        color: var(--nike-white);
       }
     }
 
@@ -63,37 +63,34 @@
     .workspace-tab {
       display: flex;
       flex-direction: column;
-      min-width: 250px;
-      padding: 12px 16px;
-      border-radius: 12px 12px 0 0;
+      min-width: 200px;
+      padding: 20px 8px 16px;
       border: none;
-      border-top: 1px solid #f9f1e5;
-      background: #f9f1e5;
+      border-bottom: 3px solid transparent;
+      background: transparent;
       cursor: pointer;
       text-align: left;
-      transition: all 0.3s ease;
-      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+      transition: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
 
       &.active {
-        background: linear-gradient(135deg, #fef9f3 0%, #ffffff 100%);
-        border-top: 5px solid #ff9a58;
-        box-shadow: 0 4px 12px rgba(255, 154, 88, 0.15);
+        background: transparent;
+        border-bottom-color: var(--nike-white);
       }
 
       &:hover:not(.active) {
-        background: #fcf6ed;
-        transform: translateY(-2px);
-        box-shadow: 0 3px 8px rgba(255, 154, 88, 0.1);
+        background: rgba(255, 255, 255, 0.05);
+        border-bottom-color: var(--nike-gray-medium);
       }
 
       .tab-title {
-        color: #2c3e50;
-        font-family: 'Amazon Ember', -apple-system, Roboto, Helvetica, sans-serif;
-        font-size: 16px;
+        color: var(--nike-white);
+        font-family: 'Helvetica Neue', 'Futura', -apple-system, Roboto, sans-serif;
+        font-size: 11px;
         font-weight: 700;
-        line-height: 24px;
-        letter-spacing: -0.2px;
-        margin-bottom: 4px;
+        line-height: 16px;
+        letter-spacing: 0.5px;
+        text-transform: uppercase;
+        margin-bottom: 6px;
       }
 
       .tab-kpi {
@@ -102,11 +99,13 @@
         gap: 2px;
 
         .kpi-label {
-          color: #6b7280;
-          font-family: 'Amazon Ember', -apple-system, Roboto, Helvetica, sans-serif;
-          font-size: 12px;
-          font-weight: 400;
-          line-height: 16px;
+          color: var(--nike-gray-medium);
+          font-family: 'Helvetica Neue', -apple-system, Roboto, sans-serif;
+          font-size: 10px;
+          font-weight: 500;
+          line-height: 14px;
+          letter-spacing: 0.5px;
+          text-transform: uppercase;
         }
 
         .kpi-value {
@@ -115,19 +114,19 @@
           gap: 10px;
 
           .primary-value {
-            color: #1a7ba8;
-            font-family: 'Open Sans', -apple-system, Roboto, Helvetica, sans-serif;
-            font-size: 20px;
-            font-weight: 600;
-            line-height: 24px;
-            letter-spacing: -0.2px;
+            color: var(--nike-white);
+            font-family: 'Helvetica Neue', -apple-system, Roboto, sans-serif;
+            font-size: 22px;
+            font-weight: 700;
+            line-height: 28px;
+            letter-spacing: -0.5px;
           }
 
           .sub-value {
-            color: #6b9faf;
-            font-family: 'Open Sans', -apple-system, Roboto, Helvetica, sans-serif;
-            font-size: 20px;
-            font-weight: 400;
+            color: var(--nike-gray-medium);
+            font-family: 'Helvetica Neue', -apple-system, Roboto, sans-serif;
+            font-size: 18px;
+            font-weight: 500;
             line-height: 24px;
           }
 
@@ -137,10 +136,10 @@
             gap: 5px;
 
             .indicator-text {
-              color: #ff6b6b;
-              font-family: 'SF Pro Display', -apple-system, Roboto, Helvetica, sans-serif;
-              font-size: 14px;
-              font-weight: 400;
+              color: var(--nike-orange);
+              font-family: 'Helvetica Neue', -apple-system, Roboto, sans-serif;
+              font-size: 13px;
+              font-weight: 600;
               line-height: 24px;
             }
           }
