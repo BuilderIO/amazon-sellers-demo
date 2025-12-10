@@ -255,14 +255,15 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    background-color: #0f1b2a;
-    padding: 11px 20px 11px 20px;
+    background: linear-gradient(135deg, #0a5f8a 0%, #1a7ba8 50%, #2891c4 100%);
+    padding: 11px 20px;
     height: 56px;
     width: 100%;
     position: sticky;
     top: 0;
     z-index: 1000;
     gap: 16px;
+    box-shadow: 0 4px 16px rgba(26, 123, 168, 0.25);
 
     .navbar-service {
       display: flex;
@@ -273,21 +274,23 @@
         display: flex;
         width: 54px;
         height: 18px;
+        filter: brightness(1.2);
       }
 
       .store-name {
-        color: #d1d5db;
+        color: #ffffff;
         text-align: center;
         font-family: 'Open Sans', -apple-system, Roboto, Helvetica, sans-serif;
         font-size: 14px;
         font-weight: 800;
         line-height: 18px;
+        text-shadow: 0 1px 3px rgba(0, 0, 0, 0.15);
       }
 
       .divider {
         width: 1px;
         height: 34px;
-        background: #414d5c;
+        background: rgba(255, 255, 255, 0.25);
       }
 
       .market-selector {
@@ -295,9 +298,14 @@
         align-items: center;
         gap: 4px;
         cursor: pointer;
+        transition: all 0.2s ease;
+
+        &:hover {
+          transform: translateY(-1px);
+        }
 
         .market-text {
-          color: #d1d5db;
+          color: #ffffff;
           font-family: 'Open Sans', -apple-system, Roboto, Helvetica, sans-serif;
           font-size: 14px;
           font-weight: 800;
@@ -311,7 +319,7 @@
         gap: 5px;
 
         .health-label {
-          color: #d1d5db;
+          color: #ffffff;
           font-family: 'Amazon Ember', -apple-system, Roboto, Helvetica, sans-serif;
           font-size: 14px;
           font-weight: 700;
@@ -325,12 +333,13 @@
           justify-content: center;
           align-items: center;
           border-radius: 20px;
-          background: #27a847;
-          color: #ffffff;
+          background: linear-gradient(135deg, #50e3c2 0%, #4ecdc4 100%);
+          color: #0a5f8a;
           font-family: 'Amazon Ember', -apple-system, Roboto, Helvetica, sans-serif;
           font-size: 14px;
           font-weight: 700;
           line-height: 20px;
+          box-shadow: 0 2px 8px rgba(78, 205, 196, 0.3);
         }
       }
     }
@@ -348,9 +357,17 @@
         align-items: center;
         min-height: 32px;
         padding: 4px 12px 4px 10px;
-        border-radius: 8px;
-        border: 1px solid #656871;
-        background: #161d26;
+        border-radius: 20px;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        background: rgba(255, 255, 255, 0.15);
+        backdrop-filter: blur(10px);
+        transition: all 0.2s ease;
+
+        &:hover,
+        &:focus-within {
+          background: rgba(255, 255, 255, 0.25);
+          border-color: rgba(255, 255, 255, 0.35);
+        }
 
         .search-icon {
           width: 16px;
@@ -364,7 +381,7 @@
           border: none;
           outline: none;
           background: transparent;
-          color: #dedee3;
+          color: #ffffff;
           font-family: 'Amazon Ember', -apple-system, Roboto, Helvetica, sans-serif;
           font-size: 14px;
           font-style: italic;
@@ -372,7 +389,7 @@
           line-height: 20px;
 
           &::placeholder {
-            color: #a4a4ad;
+            color: rgba(255, 255, 255, 0.7);
           }
         }
       }
@@ -386,7 +403,7 @@
       .divider {
         width: 1px;
         height: 34px;
-        background: #414d5c;
+        background: rgba(255, 255, 255, 0.25);
       }
 
       .action-group {
@@ -394,9 +411,14 @@
         align-items: center;
         gap: 4px;
         cursor: pointer;
+        transition: all 0.2s ease;
+
+        &:hover {
+          transform: translateY(-1px);
+        }
 
         .action-text {
-          color: #d1d5db;
+          color: #ffffff;
           font-family: 'Amazon Ember', -apple-system, Roboto, Helvetica, sans-serif;
           font-size: 14px;
           font-weight: 700;
@@ -410,6 +432,11 @@
         align-items: center;
         justify-content: center;
         cursor: pointer;
+        transition: all 0.2s ease;
+
+        &:hover {
+          transform: scale(1.1);
+        }
       }
     }
 
