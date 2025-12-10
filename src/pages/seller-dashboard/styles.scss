@@ -283,23 +283,24 @@
         display: flex;
         width: 54px;
         height: 18px;
-        filter: brightness(1.2);
+        filter: brightness(0) invert(1);
       }
 
       .store-name {
-        color: #ffffff;
+        color: var(--nike-white);
         text-align: center;
-        font-family: 'Open Sans', -apple-system, Roboto, Helvetica, sans-serif;
-        font-size: 14px;
-        font-weight: 800;
+        font-family: 'Helvetica Neue', 'Futura', -apple-system, Roboto, sans-serif;
+        font-size: 13px;
+        font-weight: 700;
         line-height: 18px;
-        text-shadow: 0 1px 3px rgba(0, 0, 0, 0.15);
+        letter-spacing: 0.5px;
+        text-transform: uppercase;
       }
 
       .divider {
         width: 1px;
-        height: 34px;
-        background: rgba(255, 255, 255, 0.25);
+        height: 24px;
+        background: var(--nike-gray-dark);
       }
 
       .market-selector {
@@ -307,18 +308,19 @@
         align-items: center;
         gap: 4px;
         cursor: pointer;
-        transition: all 0.2s ease;
+        transition: all 0.15s ease;
 
         &:hover {
-          transform: translateY(-1px);
+          opacity: 0.7;
         }
 
         .market-text {
-          color: #ffffff;
-          font-family: 'Open Sans', -apple-system, Roboto, Helvetica, sans-serif;
-          font-size: 14px;
-          font-weight: 800;
+          color: var(--nike-white);
+          font-family: 'Helvetica Neue', -apple-system, Roboto, sans-serif;
+          font-size: 12px;
+          font-weight: 600;
           line-height: 18px;
+          letter-spacing: 0.3px;
         }
       }
 
