@@ -198,4 +198,30 @@
       flex-wrap: wrap;
     }
   }
+
+  .products-page {
+    .action-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 16px;
+
+      @media (max-width: 768px) {
+        flex-direction: column;
+        align-items: stretch;
+
+        .primary-actions,
+        .secondary-actions {
+          width: 100%;
+
+          > div {
+            width: 100%;
+            flex-wrap: wrap;
+          }
+        }
+      }
+    }
+  }
 }

@@ -9,9 +9,29 @@ import { ActionBar } from './components/action-bar';
 import { SalesSection } from './components/sales-section';
 import { OrdersNewsSection } from './components/orders-news-section';
 import { ForumsAdvertisingSection } from './components/forums-advertising-section';
+import { ProductsPage } from './components/products-page';
 
 export function App() {
   const [activeWorkspace, setActiveWorkspace] = useState('my-business');
+
+  const renderWorkspaceContent = () => {
+    switch (activeWorkspace) {
+      case 'products':
+        return <ProductsPage />;
+      case 'my-business':
+      default:
+        return (
+          <>
+            <ActionBar />
+            <SpaceBetween size="l">
+              <SalesSection />
+              <OrdersNewsSection />
+              <ForumsAdvertisingSection />
+            </SpaceBetween>
+          </>
+        );
+    }
+  };
 
   return (
     <AppLayout
@@ -22,16 +42,7 @@ export function App() {
         <div className="seller-dashboard">
           <WorkspaceTabs activeWorkspace={activeWorkspace} onWorkspaceChange={setActiveWorkspace} />
           <div className="main-content">
-            <ContentLayout
-              disableOverlap
-              header={<ActionBar />}
-            >
-              <SpaceBetween size="l">
-                <SalesSection />
-                <OrdersNewsSection />
-                <ForumsAdvertisingSection />
-              </SpaceBetween>
-            </ContentLayout>
+            <ContentLayout disableOverlap>{renderWorkspaceContent()}</ContentLayout>
           </div>
         </div>
       }
