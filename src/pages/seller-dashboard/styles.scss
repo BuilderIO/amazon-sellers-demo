@@ -149,11 +149,46 @@
   }
 
   .main-content {
-    background: transparent;
-    padding: 16px;
+    background: var(--nike-white);
+    padding: 48px 24px;
+    max-width: 1440px;
+    margin: 0 auto;
 
     @media (max-width: 768px) {
-      padding: 12px;
+      padding: 24px 16px;
+    }
+
+    // Nike-inspired typography
+    h1, h2, h3 {
+      font-family: 'Helvetica Neue', 'Futura', -apple-system, Roboto, sans-serif;
+      font-weight: 700;
+      color: var(--nike-black);
+      letter-spacing: -0.5px;
+    }
+
+    h1 {
+      font-size: 48px;
+      line-height: 52px;
+      margin-bottom: 32px;
+    }
+
+    h2 {
+      font-size: 32px;
+      line-height: 36px;
+      margin-bottom: 24px;
+    }
+
+    h3 {
+      font-size: 24px;
+      line-height: 28px;
+      margin-bottom: 16px;
+    }
+
+    p {
+      font-family: 'Helvetica Neue', -apple-system, Roboto, sans-serif;
+      font-size: 16px;
+      line-height: 24px;
+      color: var(--nike-gray-dark);
     }
   }
 
