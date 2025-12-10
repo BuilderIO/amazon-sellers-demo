@@ -19,21 +19,21 @@ import Pagination from '@cloudscape-design/components/pagination';
 import PropertyFilter from '@cloudscape-design/components/property-filter';
 
 const listingsStatusData = [
-  { x: 'Active', y: 544, color: '#3184C2' },
-  { x: 'Improve listing quality', y: 23, color: '#3184C2' },
-  { x: 'Active listings', y: 150, color: '#3184C2' },
-  { x: 'Search suppressed', y: 121, color: '#3184C2' },
-  { x: 'Inactive', y: 600, color: '#D13212' },
-  { x: 'Approval required', y: 23, color: '#D13212' },
-  { x: 'Blocked', y: 33, color: '#D13212' },
-  { x: 'Detail page removed', y: 3, color: '#D13212' },
-  { x: 'Paused', y: 1, color: '#6B7280' },
-  { x: 'Pricing issue', y: 1, color: '#6B7280' },
-  { x: 'Start date in future', y: 1, color: '#6B7280' },
-  { x: 'Other issues', y: 1, color: '#6B7280' },
-  { x: 'Out of stock', y: 143, color: '#D13212' },
-  { x: 'Closed', y: 22, color: '#6B7280' },
-  { x: 'Incomplete', y: 311, color: '#6B7280' },
+  { x: 'Active', y: 544, color: '#0073bb' },
+  { x: 'Improve listing quality', y: 23, color: '#0073bb' },
+  { x: 'Active listings', y: 150, color: '#0073bb' },
+  { x: 'Search suppressed', y: 121, color: '#0073bb' },
+  { x: 'Inactive', y: 600, color: '#d13212' },
+  { x: 'Approval required', y: 23, color: '#d13212' },
+  { x: 'Blocked', y: 33, color: '#d13212' },
+  { x: 'Detail page removed', y: 3, color: '#d13212' },
+  { x: 'Paused', y: 1, color: '#545b64' },
+  { x: 'Pricing issue', y: 1, color: '#545b64' },
+  { x: 'Start date in future', y: 1, color: '#545b64' },
+  { x: 'Other issues', y: 1, color: '#545b64' },
+  { x: 'Out of stock', y: 143, color: '#d13212' },
+  { x: 'Closed', y: 22, color: '#545b64' },
+  { x: 'Incomplete', y: 311, color: '#545b64' },
 ];
 
 const conversionRateData = [
@@ -173,6 +173,23 @@ export function ProductsPage() {
               hideLegend
               horizontalBars
               stackedBars={false}
+              xDomain={[
+                'Active',
+                'Improve listing quality',
+                'Active listings',
+                'Search suppressed',
+                'Inactive',
+                'Approval required',
+                'Blocked',
+                'Detail page removed',
+                'Paused',
+                'Pricing issue',
+                'Start date in future',
+                'Other issues',
+                'Out of stock',
+                'Closed',
+                'Incomplete',
+              ]}
               empty={
                 <Box textAlign="center" color="inherit">
                   <b>No data available</b>
