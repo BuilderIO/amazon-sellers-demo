@@ -2,8 +2,24 @@
 // SPDX-License-Identifier: MIT-0
 
 .seller-dashboard {
+  // Beachy color palette
+  --beach-ocean-deep: #0a5f8a;
+  --beach-ocean-mid: #1a7ba8;
+  --beach-ocean-light: #2891c4;
+  --beach-turquoise: #4ecdc4;
+  --beach-turquoise-light: #50e3c2;
+  --beach-coral: #ff9a58;
+  --beach-coral-pink: #ff6b6b;
+  --beach-sand: #f4e8d7;
+  --beach-sand-light: #f9f1e5;
+  --beach-sand-lighter: #fcf6ed;
+  --beach-cream: #fef9f3;
+  --beach-white: #ffffff;
+  --beach-text-dark: #2c3e50;
+  --beach-text-medium: #6b7280;
+
   min-height: 100vh;
-  background: linear-gradient(135deg, #fef9f3 0%, #fdf5eb 100%);
+  background: linear-gradient(135deg, var(--beach-cream) 0%, #fdf5eb 100%);
 
   .workspace-tabs {
     display: flex;
