@@ -10,6 +10,7 @@ import { SalesSection } from './components/sales-section';
 import { OrdersNewsSection } from './components/orders-news-section';
 import { ForumsAdvertisingSection } from './components/forums-advertising-section';
 import { ProductsPage } from './components/products-page';
+import { Navbar } from './components/navbar';
 
 export function App() {
   const [activeWorkspace, setActiveWorkspace] = useState('my-business');
@@ -40,6 +41,7 @@ export function App() {
       headerSelector="#header"
       content={
         <div className="seller-dashboard">
+          <Navbar />
           <WorkspaceTabs activeWorkspace={activeWorkspace} onWorkspaceChange={setActiveWorkspace} />
           <div className="main-content">
             <ContentLayout disableOverlap>{renderWorkspaceContent()}</ContentLayout>
