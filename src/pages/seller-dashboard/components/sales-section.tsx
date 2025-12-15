@@ -76,7 +76,7 @@ export function SalesSection() {
           type: 'line' as const,
           data: generateSalesData(dates),
           valueFormatter: (value: number) => `$${value.toLocaleString()}`,
-        }
+        },
       );
     }
 
@@ -112,7 +112,7 @@ export function SalesSection() {
           type: 'line' as const,
           data: generateUnitsData(dates),
           valueFormatter: (value: number) => value.toFixed(0),
-        }
+        },
       );
     }
 
