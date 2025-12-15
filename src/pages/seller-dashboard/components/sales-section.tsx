@@ -182,7 +182,7 @@ export function SalesSection() {
         </ColumnLayout>
 
         <div className="chart-container">
-          <SpaceBetween size="l">
+          <ColumnLayout columns={2}>
             <div>
               <Box variant="h3" padding={{ bottom: 's' }}>
                 Product sales
@@ -239,7 +239,7 @@ export function SalesSection() {
                 }}
               />
             </div>
-          </SpaceBetween>
+          </ColumnLayout>
         </div>
       </SpaceBetween>
     </Container>
