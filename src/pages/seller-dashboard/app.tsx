@@ -3,8 +3,13 @@
 import React, { useState } from 'react';
 import AppLayout from '@cloudscape-design/components/app-layout';
 import ContentLayout from '@cloudscape-design/components/content-layout';
+import SpaceBetween from '@cloudscape-design/components/space-between';
 import { WorkspaceTabs } from './components/workspace-tabs';
 import { Navbar } from './components/navbar';
+import { ActionBar } from './components/action-bar';
+import { SalesSection } from './components/sales-section';
+import { OrdersNewsSection } from './components/orders-news-section';
+import { ForumsAdvertisingSection } from './components/forums-advertising-section';
 
 export function App() {
   const [activeWorkspace, setActiveWorkspace] = useState('my-business');
@@ -20,7 +25,16 @@ export function App() {
         return emptyPage;
       case 'my-business':
       default:
-        return emptyPage;
+        return (
+          <>
+            <ActionBar />
+            <SpaceBetween size="l">
+              <SalesSection />
+              <OrdersNewsSection />
+              <ForumsAdvertisingSection />
+            </SpaceBetween>
+          </>
+        );
     }
   };
 
