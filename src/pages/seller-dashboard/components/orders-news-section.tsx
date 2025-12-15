@@ -3,41 +3,43 @@
 import React, { useState } from 'react';
 import Container from '@cloudscape-design/components/container';
 import Header from '@cloudscape-design/components/header';
-import SpaceBetween from '@cloudscape-design/components/space-between';
-import Grid from '@cloudscape-design/components/grid';
-import Box from '@cloudscape-design/components/box';
-import Select from '@cloudscape-design/components/select';
-import FormField from '@cloudscape-design/components/form-field';
-import Link from '@cloudscape-design/components/link';
 import ColumnLayout from '@cloudscape-design/components/column-layout';
+import Select from '@cloudscape-design/components/select';
+import Box from '@cloudscape-design/components/box';
+import Link from '@cloudscape-design/components/link';
+import SpaceBetween from '@cloudscape-design/components/space-between';
+import Badge from '@cloudscape-design/components/badge';
 import Icon from '@cloudscape-design/components/icon';
 
-export function OrdersNewsSection() {
-  const [selectedPeriod, setSelectedPeriod] = useState({ label: 'Last 90 days', value: '90d' });
+const newsItems = [
+  {
+    date: 'Jan 24, 2024',
+    title: 'Webinars: Best Practices for Resellers and Sponsored Products',
+  },
+  {
+    date: 'Jan 22, 2024',
+    title: 'Save time by running simultaneous experiments on brand listing content',
+  },
+  {
+    date: 'Jan 19, 2024',
+    title: 'Make sure your third-party app is vetted by Amazon',
+  },
+];
 
-  const newsItems = [
-    {
-      date: 'Jan 24, 2024',
-      title: 'Webinars: Best Practices for Resellers and Sponsored Products',
-    },
-    {
-      date: 'Jan 22, 2024',
-      title: 'Save time by running simultaneous experiments on brand listing content',
-    },
-    {
-      date: 'Jan 19, 2024',
-      title: 'Make sure your third-party app is vetted by Amazon',
-    },
-  ];
+export function OrdersNewsSection() {
+  const [ordersPeriod, setOrdersPeriod] = useState({
+    label: 'Last 90 days',
+    value: '90',
+  });
 
   return (
-    <Grid gridDefinition={[{ colspan: 6 }, { colspan: 6 }]}>
+    <ColumnLayout columns={2}>
       <Container
         header={
           <Header
             variant="h2"
             actions={
-              <Link href="#" variant="primary">
+              <Link variant="info" href="#">
                 Manage orders
               </Link>
             }
@@ -46,18 +48,16 @@ export function OrdersNewsSection() {
           </Header>
         }
       >
-        <SpaceBetween size="m">
-          <FormField>
-            <Select
-              selectedOption={selectedPeriod}
-              onChange={({ detail }) => setSelectedPeriod(detail.selectedOption)}
-              options={[
-                { label: 'Last 90 days', value: '90d' },
-                { label: 'Last 30 days', value: '30d' },
-                { label: 'Last 7 days', value: '7d' },
-              ]}
-            />
-          </FormField>
+        <SpaceBetween size="l">
+          <Select
+            selectedOption={ordersPeriod}
+            onChange={({ detail }) => setOrdersPeriod(detail.selectedOption)}
+            options={[
+              { label: 'Last 30 days', value: '30' },
+              { label: 'Last 90 days', value: '90' },
+              { label: 'Last 180 days', value: '180' },
+            ]}
+          />
 
           <div>
             <Box variant="h3" padding={{ bottom: 's' }}>
@@ -66,25 +66,25 @@ export function OrdersNewsSection() {
             <ColumnLayout columns={2} variant="text-grid">
               <div>
                 <Box variant="awsui-key-label">Pending</Box>
-                <Box variant="h2" fontSize="heading-l">
+                <Box variant="h1" fontSize="heading-xl" fontWeight="bold" color="text-status-info">
                   41
                 </Box>
               </div>
               <div>
                 <Box variant="awsui-key-label">Unshipped</Box>
-                <Box variant="h2" fontSize="heading-l">
+                <Box variant="h1" fontSize="heading-xl" fontWeight="bold" color="text-status-info">
                   1,203
                 </Box>
               </div>
               <div>
                 <Box variant="awsui-key-label">Cancelled</Box>
-                <Box variant="h2" fontSize="heading-l">
+                <Box variant="h1" fontSize="heading-xl" fontWeight="bold">
                   2,459
                 </Box>
               </div>
               <div>
                 <Box variant="awsui-key-label">Shipped</Box>
-                <Box variant="h2" fontSize="heading-l">
+                <Box variant="h1" fontSize="heading-xl" fontWeight="bold">
                   33,350
                 </Box>
               </div>
@@ -98,19 +98,19 @@ export function OrdersNewsSection() {
             <ColumnLayout columns={2} variant="text-grid">
               <div>
                 <Box variant="awsui-key-label">Pending</Box>
-                <Box variant="h2" fontSize="heading-l">
+                <Box variant="h1" fontSize="heading-xl" fontWeight="bold" color="text-status-info">
                   47,298
                 </Box>
               </div>
               <div>
                 <Box variant="awsui-key-label">Total</Box>
-                <Box variant="h2" fontSize="heading-l">
+                <Box variant="h1" fontSize="heading-xl" fontWeight="bold" color="text-status-info">
                   5,129,394
                 </Box>
               </div>
               <div>
                 <Box variant="awsui-key-label">Cancelled</Box>
-                <Box variant="h2" fontSize="heading-l">
+                <Box variant="h1" fontSize="heading-xl" fontWeight="bold">
                   202,349
                 </Box>
               </div>
@@ -124,7 +124,7 @@ export function OrdersNewsSection() {
           <Header
             variant="h2"
             actions={
-              <Link href="#" variant="primary">
+              <Link variant="info" href="#">
                 View
               </Link>
             }
@@ -136,9 +136,7 @@ export function OrdersNewsSection() {
         <SpaceBetween size="m">
           {newsItems.map((item, index) => (
             <div key={index} className="news-item">
-              <Box variant="small" color="text-body-secondary">
-                {item.date}
-              </Box>
+              <Badge color="grey">{item.date}</Badge>
               <Link href="#" fontSize="body-m">
                 {item.title}
               </Link>
@@ -147,6 +145,6 @@ export function OrdersNewsSection() {
           ))}
         </SpaceBetween>
       </Container>
-    </Grid>
+    </ColumnLayout>
   );
 }

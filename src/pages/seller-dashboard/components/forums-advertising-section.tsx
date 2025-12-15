@@ -1,28 +1,30 @@
 // Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved.
 // SPDX-License-Identifier: MIT-0
-import React, { useState } from 'react';
+import React from 'react';
 import Container from '@cloudscape-design/components/container';
 import Header from '@cloudscape-design/components/header';
-import SpaceBetween from '@cloudscape-design/components/space-between';
-import Grid from '@cloudscape-design/components/grid';
+import ColumnLayout from '@cloudscape-design/components/column-layout';
 import Box from '@cloudscape-design/components/box';
 import Link from '@cloudscape-design/components/link';
-import ColumnLayout from '@cloudscape-design/components/column-layout';
+import SpaceBetween from '@cloudscape-design/components/space-between';
+import KeyValuePairs from '@cloudscape-design/components/key-value-pairs';
 import Select from '@cloudscape-design/components/select';
-import FormField from '@cloudscape-design/components/form-field';
 import Icon from '@cloudscape-design/components/icon';
 
 export function ForumsAdvertisingSection() {
-  const [selectedPeriod, setSelectedPeriod] = useState({ label: 'Today so far', value: 'today' });
+  const [adPeriod, setAdPeriod] = React.useState({
+    label: 'Today so far',
+    value: 'today',
+  });
 
   return (
-    <Grid gridDefinition={[{ colspan: 6 }, { colspan: 6 }]}>
+    <ColumnLayout columns={2}>
       <Container
         header={
           <Header
             variant="h2"
             actions={
-              <Link href="#" variant="primary">
+              <Link variant="info" href="#" external>
                 View
               </Link>
             }
@@ -31,9 +33,26 @@ export function ForumsAdvertisingSection() {
           </Header>
         }
       >
-        <Box padding={{ vertical: 'xl' }} textAlign="center" color="text-body-secondary">
-          <Box variant="p">No recent activity</Box>
-        </Box>
+        <SpaceBetween size="m">
+          <div className="news-item">
+            <Link href="#" fontSize="body-m">
+              Seller Fulfilled Prime Holiday 2024 Peak Preparation
+            </Link>
+            <Icon name="angle-right" />
+          </div>
+          <div className="news-item">
+            <Link href="#" fontSize="body-m">
+              Product Condition Issues on ASINs
+            </Link>
+            <Icon name="angle-right" />
+          </div>
+          <div className="news-item">
+            <Link href="#" fontSize="body-m">
+              Updated Dangerous Goods Identification Guide (DGIG)
+            </Link>
+            <Icon name="angle-right" />
+          </div>
+        </SpaceBetween>
       </Container>
 
       <Container
@@ -41,7 +60,7 @@ export function ForumsAdvertisingSection() {
           <Header
             variant="h2"
             actions={
-              <Link href="#" variant="primary" external>
+              <Link variant="info" href="#" external>
                 Manage advertising <Icon name="external" />
               </Link>
             }
@@ -51,77 +70,99 @@ export function ForumsAdvertisingSection() {
         }
       >
         <SpaceBetween size="l">
-          <FormField>
-            <Select
-              selectedOption={selectedPeriod}
-              onChange={({ detail }) => setSelectedPeriod(detail.selectedOption)}
-              options={[
-                { label: 'Today so far', value: 'today' },
-                { label: 'Last 7 days', value: '7d' },
-                { label: 'Last 30 days', value: '30d' },
-              ]}
-            />
-          </FormField>
+          <Select
+            selectedOption={adPeriod}
+            onChange={({ detail }) => setAdPeriod(detail.selectedOption)}
+            options={[
+              { label: 'Today so far', value: 'today' },
+              { label: 'Yesterday', value: 'yesterday' },
+              { label: 'Last 7 days', value: '7' },
+              { label: 'Last 30 days', value: '30' },
+            ]}
+            filteringType="auto"
+          />
 
           <div>
             <Box variant="h3" padding={{ bottom: 's' }}>
               Sponsored Products sales
             </Box>
-            <ColumnLayout columns={2} variant="text-grid" borders="vertical">
-              <div>
-                <Box variant="awsui-key-label">Attributed sales</Box>
-                <Box variant="h2" fontSize="heading-l">
-                  $90,344.18
-                </Box>
-              </div>
-              <div>
-                <Box variant="awsui-key-label">Spend</Box>
-                <Box variant="h2" fontSize="heading-l">
-                  $25,812.62
-                </Box>
-              </div>
-              <div>
-                <Box variant="awsui-key-label">Cost per click</Box>
-                <Box variant="h2" fontSize="heading-l">
-                  $1.80
-                </Box>
-              </div>
-              <div>
-                <Box variant="awsui-key-label">ROAS</Box>
-                <Box variant="h2" fontSize="heading-l">
-                  3.50
-                </Box>
-              </div>
-            </ColumnLayout>
+            <KeyValuePairs
+              columns={2}
+              items={[
+                {
+                  label: 'Attributed sales',
+                  value: (
+                    <Box variant="h2" fontSize="heading-xl">
+                      $90,344.18
+                    </Box>
+                  ),
+                },
+                {
+                  label: 'Spend',
+                  value: (
+                    <Box variant="h2" fontSize="heading-xl">
+                      $25,812.62
+                    </Box>
+                  ),
+                },
+                {
+                  label: 'Cost per click',
+                  value: (
+                    <Box variant="h2" fontSize="heading-xl">
+                      $1.80
+                    </Box>
+                  ),
+                },
+                {
+                  label: 'ROAS',
+                  value: (
+                    <Box variant="h2" fontSize="heading-xl">
+                      3.50
+                    </Box>
+                  ),
+                },
+              ]}
+            />
           </div>
+
+          <Box variant="hr" />
 
           <div>
             <Box variant="h3" padding={{ bottom: 's' }}>
               Sponsored Products impressions
             </Box>
-            <ColumnLayout columns={3} variant="text-grid" borders="vertical">
-              <div>
-                <Box variant="awsui-key-label">Total impressions</Box>
-                <Box variant="h2" fontSize="heading-l">
-                  1,200,000
-                </Box>
-              </div>
-              <div>
-                <Box variant="awsui-key-label">Total clicks</Box>
-                <Box variant="h2" fontSize="heading-l">
-                  14,340
-                </Box>
-              </div>
-              <div>
-                <Box variant="awsui-key-label">Click through rate</Box>
-                <Box variant="h2" fontSize="heading-l">
-                  1.20%
-                </Box>
-              </div>
-            </ColumnLayout>
+            <KeyValuePairs
+              columns={3}
+              items={[
+                {
+                  label: 'Total impressions',
+                  value: (
+                    <Box variant="h2" fontSize="heading-xl">
+                      1,200,000
+                    </Box>
+                  ),
+                },
+                {
+                  label: 'Total clicks',
+                  value: (
+                    <Box variant="h2" fontSize="heading-xl">
+                      14,340
+                    </Box>
+                  ),
+                },
+                {
+                  label: 'Click through rate',
+                  value: (
+                    <Box variant="h2" fontSize="heading-xl">
+                      1.20%
+                    </Box>
+                  ),
+                },
+              ]}
+            />
           </div>
         </SpaceBetween>
       </Container>
-    </Grid>
+    </ColumnLayout>
   );
 }

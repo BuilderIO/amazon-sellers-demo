@@ -5,23 +5,24 @@ import AppLayout from '@cloudscape-design/components/app-layout';
 import ContentLayout from '@cloudscape-design/components/content-layout';
 import SpaceBetween from '@cloudscape-design/components/space-between';
 import { WorkspaceTabs } from './components/workspace-tabs';
+import { Navbar } from './components/navbar';
 import { ActionBar } from './components/action-bar';
 import { SalesSection } from './components/sales-section';
 import { OrdersNewsSection } from './components/orders-news-section';
 import { ForumsAdvertisingSection } from './components/forums-advertising-section';
-import { ProductsPage } from './components/products-page';
-import { InventoryPage } from './components/inventory-page';
-import { Navbar } from './components/navbar';
 
 export function App() {
   const [activeWorkspace, setActiveWorkspace] = useState('my-business');
 
   const renderWorkspaceContent = () => {
+    const emptyPage = <div style={{ minHeight: '80vh' }} />;
     switch (activeWorkspace) {
       case 'products':
-        return <ProductsPage />;
+        return emptyPage;
       case 'inventory':
-        return <InventoryPage />;
+        return emptyPage;
+      case 'orders':
+        return emptyPage;
       case 'my-business':
       default:
         return (
