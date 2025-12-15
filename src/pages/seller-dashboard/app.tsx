@@ -3,14 +3,7 @@
 import React, { useState } from 'react';
 import AppLayout from '@cloudscape-design/components/app-layout';
 import ContentLayout from '@cloudscape-design/components/content-layout';
-import SpaceBetween from '@cloudscape-design/components/space-between';
 import { WorkspaceTabs } from './components/workspace-tabs';
-import { ActionBar } from './components/action-bar';
-import { SalesSection } from './components/sales-section';
-import { OrdersNewsSection } from './components/orders-news-section';
-import { ForumsAdvertisingSection } from './components/forums-advertising-section';
-import { ProductsPage } from './components/products-page';
-import { InventoryPage } from './components/inventory-page';
 import { Navbar } from './components/navbar';
 
 export function App() {
@@ -19,21 +12,14 @@ export function App() {
   const renderWorkspaceContent = () => {
     switch (activeWorkspace) {
       case 'products':
-        return <ProductsPage />;
+        return null;
       case 'inventory':
-        return <InventoryPage />;
+        return null;
+      case 'orders':
+        return null;
       case 'my-business':
       default:
-        return (
-          <>
-            <ActionBar />
-            <SpaceBetween size="l">
-              <SalesSection />
-              <OrdersNewsSection />
-              <ForumsAdvertisingSection />
-            </SpaceBetween>
-          </>
-        );
+        return null;
     }
   };
 
