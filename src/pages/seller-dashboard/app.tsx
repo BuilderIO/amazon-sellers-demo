@@ -10,16 +10,17 @@ export function App() {
   const [activeWorkspace, setActiveWorkspace] = useState('my-business');
 
   const renderWorkspaceContent = () => {
+    const emptyPage = <div style={{ minHeight: '80vh' }} />;
     switch (activeWorkspace) {
       case 'products':
-        return null;
+        return emptyPage;
       case 'inventory':
-        return null;
+        return emptyPage;
       case 'orders':
-        return null;
+        return emptyPage;
       case 'my-business':
       default:
-        return null;
+        return emptyPage;
     }
   };
 
