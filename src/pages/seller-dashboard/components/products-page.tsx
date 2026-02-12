@@ -16,14 +16,14 @@ import ButtonDropdown from '@cloudscape-design/components/button-dropdown';
 
 
 const listingsStatusData = [
-  { x: 'Active', y: 544, color: '#688ae8' },
+  { x: 'Active', y: 544, color: '#e85668' },
   { x: 'Inactive', y: 600, color: '#c33d69' },
-  { x: 'Search suppressed', y: 121, color: '#688ae8' },
+  { x: 'Search suppressed', y: 121, color: '#e85668' },
   { x: 'Out of stock', y: 143, color: '#c33d69' },
   { x: 'Incomplete', y: 311, color: '#545b64' },
-  { x: 'Active listings', y: 150, color: '#688ae8' },
+  { x: 'Active listings', y: 150, color: '#e85668' },
   { x: 'Blocked', y: 33, color: '#c33d69' },
-  { x: 'Improve listing quality', y: 23, color: '#688ae8' },
+  { x: 'Improve listing quality', y: 23, color: '#e85668' },
   { x: 'Approval required', y: 23, color: '#c33d69' },
   { x: 'Closed', y: 22, color: '#545b64' },
   { x: 'Detail page removed', y: 3, color: '#c33d69' },

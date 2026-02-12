@@ -31,8 +31,8 @@ function LoadingSpinner() {
           style={{
             width: '48px',
             height: '48px',
-            border: '3px solid rgba(5, 115, 209, 0.2)',
-            borderTopColor: '#0972d3',
+            border: '3px solid rgba(209, 50, 18, 0.2)',
+            borderTopColor: '#d13212',
             borderRadius: '50%',
             animation: 'spin 0.8s linear infinite',
             margin: '0 auto 16px',
