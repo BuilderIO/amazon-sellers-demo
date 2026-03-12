@@ -17,7 +17,7 @@
 
   min-height: 100vh;
   background: var(--amazon-gray-light);
-  font-family: 'Amazon Ember', Arial, sans-serif;
+  font-family: 'Comic Neue', cursive;
 
   .workspace-tabs {
     display: flex;
@@ -99,7 +99,7 @@
 
       .tab-title {
         color: var(--amazon-white);
-        font-family: 'Amazon Ember', Arial, sans-serif;
+        font-family: 'Comic Neue', cursive;
         font-size: 14px;
         font-weight: 700;
         line-height: 20px;
@@ -113,7 +113,7 @@
 
         .kpi-label {
           color: var(--amazon-gray-medium);
-          font-family: 'Amazon Ember', Arial, sans-serif;
+          font-family: 'Comic Neue', cursive;
           font-size: 12px;
           font-weight: 400;
           line-height: 16px;
@@ -126,7 +126,7 @@
 
           .primary-value {
             color: var(--amazon-white);
-            font-family: 'Amazon Ember', Arial, sans-serif;
+            font-family: 'Comic Neue', cursive;
             font-size: 20px;
             font-weight: 700;
             line-height: 24px;
@@ -134,7 +134,7 @@
 
           .sub-value {
             color: var(--amazon-gray);
-            font-family: 'Amazon Ember', Arial, sans-serif;
+            font-family: 'Comic Neue', cursive;
             font-size: 16px;
             font-weight: 400;
             line-height: 20px;
@@ -147,7 +147,7 @@
 
             .indicator-text {
               color: #d13212;
-              font-family: 'Amazon Ember', Arial, sans-serif;
+              font-family: 'Comic Neue', cursive;
               font-size: 13px;
               font-weight: 400;
               line-height: 24px;
@@ -170,7 +170,7 @@
 
     // Amazon typography
     h1, h2, h3 {
-      font-family: 'Amazon Ember', Arial, sans-serif;
+      font-family: 'Comic Neue', cursive;
       font-weight: 700;
       color: var(--amazon-black);
     }
@@ -194,7 +194,7 @@
     }
 
     p {
-      font-family: 'Amazon Ember', Arial, sans-serif;
+      font-family: 'Comic Neue', cursive;
       font-size: 14px;
       line-height: 20px;
       color: #0f1111;
@@ -357,7 +357,7 @@
       .store-name {
         color: var(--amazon-white);
         text-align: center;
-        font-family: 'Amazon Ember', Arial, sans-serif;
+        font-family: 'Comic Neue', cursive;
         font-size: 14px;
         font-weight: 700;
         line-height: 20px;
@@ -382,7 +382,7 @@
 
         .market-text {
           color: var(--amazon-white);
-          font-family: 'Amazon Ember', Arial, sans-serif;
+          font-family: 'Comic Neue', cursive;
           font-size: 14px;
           font-weight: 400;
           line-height: 20px;
@@ -396,7 +396,7 @@
 
         .health-label {
           color: var(--amazon-gray);
-          font-family: 'Amazon Ember', Arial, sans-serif;
+          font-family: 'Comic Neue', cursive;
           font-size: 12px;
           font-weight: 400;
           line-height: 20px;
@@ -411,7 +411,7 @@
           border-radius: 2px;
           background: #007600;
           color: var(--amazon-white);
-          font-family: 'Amazon Ember', Arial, sans-serif;
+          font-family: 'Comic Neue', cursive;
           font-size: 12px;
           font-weight: 700;
           line-height: 20px;
@@ -456,7 +456,7 @@
           outline: none;
           background: transparent;
           color: var(--amazon-black);
-          font-family: 'Amazon Ember', Arial, sans-serif;
+          font-family: 'Comic Neue', cursive;
           font-size: 14px;
           font-weight: 400;
           line-height: 20px;
@@ -492,7 +492,7 @@
 
         .action-text {
           color: var(--amazon-white);
-          font-family: 'Amazon Ember', Arial, sans-serif;
+          font-family: 'Comic Neue', cursive;
           font-size: 14px;
           font-weight: 400;
           line-height: 20px;
@@ -552,7 +552,7 @@
     border-radius: 8px !important;
     padding: 0 12px !important;
     min-height: 29px !important;
-    font-family: 'Amazon Ember', Arial, sans-serif !important;
+    font-family: 'Comic Neue', cursive !important;
     font-size: 13px !important;
     font-weight: 400 !important;
     box-shadow: 0 1px 0 rgba(255, 255, 255, 0.4) inset !important;
@@ -576,7 +576,7 @@
     border-radius: 8px !important;
     padding: 0 12px !important;
     min-height: 29px !important;
-    font-family: 'Amazon Ember', Arial, sans-serif !important;
+    font-family: 'Comic Neue', cursive !important;
     font-size: 13px !important;
     font-weight: 400 !important;
     box-shadow: 0 1px 0 rgba(255, 255, 255, 0.6) inset !important;
@@ -604,7 +604,7 @@
   [class*='awsui_header'] h2,
   [class*='awsui_header'] h3 {
     color: #0f1111 !important;
-    font-family: 'Amazon Ember', Arial, sans-serif !important;
+    font-family: 'Comic Neue', cursive !important;
     font-weight: 700 !important;
     font-size: 18px !important;
   }
@@ -670,7 +670,7 @@
 
       th {
         color: #0f1111 !important;
-        font-family: 'Amazon Ember', Arial, sans-serif !important;
+        font-family: 'Comic Neue', cursive !important;
         font-weight: 700 !important;
         font-size: 14px !important;
         padding: 12px !important;
@@ -686,7 +686,7 @@
 
       td {
         padding: 12px !important;
-        font-family: 'Amazon Ember', Arial, sans-serif !important;
+        font-family: 'Comic Neue', cursive !important;
         font-size: 14px !important;
         color: #0f1111 !important;
       }
@@ -697,7 +697,7 @@
     border: 1px solid #888c8c !important;
     border-radius: 4px !important;
     padding: 6px 10px !important;
-    font-family: 'Amazon Ember', Arial, sans-serif !important;
+    font-family: 'Comic Neue', cursive !important;
     font-size: 14px !important;
     transition: all 0.15s ease !important;
 
@@ -710,7 +710,7 @@
   [class*='awsui_select'] {
     border: 1px solid #888c8c !important;
     border-radius: 4px !important;
-    font-family: 'Amazon Ember', Arial, sans-serif !important;
+    font-family: 'Comic Neue', cursive !important;
     font-size: 14px !important;
 
     &:focus {
