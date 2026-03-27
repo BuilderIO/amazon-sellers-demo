@@ -8,7 +8,6 @@ import { WorkspaceTabs } from './components/workspace-tabs';
 import { ActionBar } from './components/action-bar';
 import { SalesSection } from './components/sales-section';
 import { OrdersNewsSection } from './components/orders-news-section';
-import { ForumsAdvertisingSection } from './components/forums-advertising-section';
 import { ProductsPage } from './components/products-page';
 import { InventoryPage } from './components/inventory-page';
 import { Navbar } from './components/navbar';
@@ -30,7 +29,6 @@ export function App() {
             <SpaceBetween size="l">
               <SalesSection />
               <OrdersNewsSection />
-              <ForumsAdvertisingSection />
             </SpaceBetween>
           </>
         );
